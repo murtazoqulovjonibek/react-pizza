@@ -41,9 +41,9 @@ const Home = () => {
   }
   return (
     <div className="w-full h-155.75 mx-auto mt-8 px-4">
-      <div className="flex h-full flex-wrap gap-8.5 overflow-y-auto mt-7">
+      <div className="flex items-center justify-between h-full flex-wrap gap-8.5 overflow-y-auto mt-7">
         {filteredPizzas.map(item => (
-          <div key={item.id} className="w-70 hover:-translate-y-1 hover:shadow-xl transition-all duration-300 rounded-xl shadow-xl">
+          <div key={item.id} className="w-65 hover:-translate-y-1 hover:shadow-xl transition-all duration-300 rounded-xl shadow-xl">
             <img className="w-full mt-2 h-65 object-contain" src={item.imageUrl} alt={item.title} />
 
             <div className="flex flex-col p-2">
